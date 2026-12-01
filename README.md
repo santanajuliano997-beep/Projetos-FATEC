@@ -1,6 +1,17 @@
 # 🎓 Projetos FATEC – Juliano Santana
 
-Portfólio dos projetos que desenvolvi no curso de **Logística** da **Fatec São José dos Campos**. Para cada projeto, registro o problema, o que eu fiz e **como foi a minha experiência**.
+## 👋 Sobre mim
+
+Olá! Eu sou o **Juliano Souza Santana**, estudante de **Logística** na **Fatec São José dos Campos**.
+
+Acredito que a logística funciona melhor quando as decisões se apoiam em dados. Por isso venho aprendendo a tratar bases de dados, montar painéis e explicar o que os números mostram de um jeito que qualquer pessoa entenda. No projeto integrador (API) atuei como **Scrum Master** de uma equipe de oito pessoas, trabalhando com um cliente real e dados públicos de emprego de São José dos Campos.
+
+**Meus interesses**
+- 📊 **Análise de dados e BI:** transformar dados brutos em painéis no Power BI e em análises com Python que ajudem a tomar decisões.
+- 🔗 **Cadeia de suprimentos:** entender como compras, estoques, produção e distribuição se conectam, e onde dá para ganhar eficiência.
+- 🚚 **Transporte e distribuição:** modais de transporte, logística multimodal e o caminho que o produto faz até chegar ao cliente.
+
+Neste repositório reúno os projetos que desenvolvi no curso. Para cada um, registro o problema, o que eu fiz e **como foi a minha experiência**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juliano%20Santana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliano-santana-776992249)
 [![YouTube](https://img.shields.io/badge/YouTube-LogMulti-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LogMulti)
