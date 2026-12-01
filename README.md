@@ -23,9 +23,11 @@ Portfólio dos projetos que desenvolvi no curso de **Logística** da **Fatec Sã
 ### 1. API – Observatório do Ecossistema Industrial e de Serviços de São José dos Campos
 **Aprendizagem por Projetos Integrados (API) · 1º semestre · 2026**
 
-📂 [Repositório do projeto](https://github.com/projetoapi08/Observat-rio-do-Ecossistema-Industrial-e-de-Servi-os-de-S-o-Jos-dos-Campos) · 🌐 [Painel no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMDdlOThiMzQtNWQ5Ny00Mzk1LWI0YWEtNGM2NzAzZmNhNDRmIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) · ▶️ [Vídeos do projeto](https://www.youtube.com/@LogMulti)
+📂 [Repositório do projeto (meu fork)](https://github.com/santanajuliano997-beep/Observat-rio-do-Ecossistema-Industrial-e-de-Servi-os-de-S-o-Jos-dos-Campos) · 👥 [Repositório original da equipe](https://github.com/projetoapi08/Observat-rio-do-Ecossistema-Industrial-e-de-Servi-os-de-S-o-Jos-dos-Campos) · 🌐 [Painel no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMDdlOThiMzQtNWQ5Ny00Mzk1LWI0YWEtNGM2NzAzZmNhNDRmIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) · ▶️ [Vídeos do projeto](https://www.youtube.com/@LogMulti)
 
+- **Status:** Sprint 3 entregue (23/11/2026); apresentação final na Feira de Soluções (03/12/2026).
 - **Cliente:** CADI e Secretaria de Desenvolvimento Econômico de São José dos Campos.
+- **Orientação:** Prof. José Jaétis (M2) e Prof. Marcus Nascimento (P2).
 - **Problema:** a cidade não tinha uma ferramenta pública que mostrasse, num só lugar, quem emprega, onde e em quais setores.
 - **Solução:** painel em Power BI, nos moldes do Observatório da Inovação RS, com dados de emprego formal da **RAIS 2024** e do **PIB dos Municípios (IBGE)**: indicadores de emprego, setores (CNAE), porte, mapa por região da cidade e peso de cada setor na economia local.
 - **Meu papel:** **Scrum Master** de uma equipe de 8 pessoas e responsável por **dados e documentação**.
