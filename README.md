@@ -65,7 +65,7 @@ Como Scrum Master, o maior desafio foi distribuir melhor as tarefas entre oito p
 ### 2. Informática Aplicada à Logística
 **Portfólio da disciplina · 2026**
 
-📂 [Repositório](https://github.com/santanajuliano997-beep/inform-tica-aplica-a-log-stica-)
+📂 [Repositório](https://github.com/santanajuliano997-beep/informatica-aplicada-a-logistica)
 
 Trabalhos de análise de dados feitos ao longo da disciplina: tratamento de dados abertos da ANTT e do Censo 2022 no Excel, dashboards no Power BI (transporte multimodal, habilitações em SP, expectativa de vida, investimentos) e modelos de regressão linear no Excel e em Python.
 
