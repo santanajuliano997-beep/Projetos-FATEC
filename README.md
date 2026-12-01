@@ -2,6 +2,8 @@
 
 ## 👋 Sobre mim
 
+<img src="imagens/foto_juliano.jpg" alt="Foto de Juliano Santana" width="200" align="right" />
+
 Olá! Eu sou o **Juliano Souza Santana**, estudante de **Logística** na **Fatec São José dos Campos**.
 
 Acredito que a logística funciona melhor quando as decisões se apoiam em dados. Por isso venho aprendendo a tratar bases de dados, montar painéis e explicar o que os números mostram de um jeito que qualquer pessoa entenda. No projeto integrador (API) atuei como **Scrum Master** de uma equipe de oito pessoas, trabalhando com um cliente real e dados públicos de emprego de São José dos Campos.
@@ -17,6 +19,8 @@ Neste repositório reúno os projetos que desenvolvi no curso. Para cada um, reg
 [![YouTube](https://img.shields.io/badge/YouTube-LogMulti-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LogMulti)
 
 `Python` · `Google Colab` · `Power BI` · `Excel` · `GitHub` · `Scrum`
+
+<br clear="right" />
 
 ---
 
